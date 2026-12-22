@@ -390,5 +390,6 @@ document.querySelectorAll('form[data-thank-you]').forEach(function (form) {
 </script>
 
 <script src="/lead-tracking.js" defer></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.gtag){gtag('event','phone_click',{page_path:location.pathname});}});</script>
 </body>
 </html>

@@ -27,3 +27,10 @@
   to = "/"
   status = 301
   force = true
+
+# Send the old Netlify address to the real domain so Google keeps one copy of each page
+[[redirects]]
+  from = "https://nwpa-roofing-quotes.netlify.app/*"
+  to = "https://nwpa-roofing-quotes.net/:splat"
+  status = 301
+  force = true
